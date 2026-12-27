@@ -1,0 +1,32 @@
+﻿BLOOMSHIFT   /   Digital validation • not a physical test
+Dimensions and distance units: mm. Nominal gaps are radial, not diametral.
+
+BloomShift   /   4 closed components, 151,200 triangles, 44017.63 mm³ solid volume
+Edges paired with opposite directions; positive signed volumes; no zero-area faces.
+Unsliced project was reopened and re-sliced in Bambu Studio 02.09.02.65. No slicer warning reported.
+; model printing time: 1h 35m 4s; total estimated time: 1h 41m 37s
+; total layer number: 104
+; total filament length [mm] : 9037.19
+; total filament weight [g] : 26.95
+
+TrackCheck   /   2 closed components, 10,368 triangles, 3080.93 mm³ solid volume
+Edges paired with opposite directions; positive signed volumes; no zero-area faces.
+Unsliced project was reopened and re-sliced in Bambu Studio 02.09.02.65. No slicer warning reported.
+; model printing time: 10m 8s; total estimated time: 16m 41s
+; total layer number: 34
+; total filament length [mm] : 1004.68
+; total filament weight [g] : 3.00
+
+Retaining track cross section   /   Nominal radial gap 0.48 mm, 1.44 mm raised rib.
+Each of the three mating tracks has a circular section independent of petal phase.
+The joint widens at the bed. Print at 100% to preserve the clearances.
+Programmed toolpath check: compared radial envelopes of extruding XY segments,
+including commanded bead widths, at each layer through the capture section.
+Smallest same-layer separation in flower: 0.466 / 0.467 / 0.467 mm at joints 1 / 2 / 3.
+Smallest same-layer separation in TrackCheck: 0.466 mm. Results are nominal only.
+The slicer estimates and separations do not measure actual flow or turning force.
+
+CAD check   /   Four B-rep solids. Desktop STEP import: 83 x 83 x 16.729 mm.
+The STEP uses fitted spline surfaces; the print projects use the triangulated version.
+All projects are physically untested. Test for clearance, retention, texture and movement.
+No printer was started. No real-world photograph is included.

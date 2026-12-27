@@ -1,0 +1,78 @@
+BLOOMSHIFT   /   Print & post
+83 mm across  •  16.73 mm tall  •  1 spool  •  3 moving joints
+P1S  /  0.4 mm nozzle  /  Textured PEI  /  PLA Silk
+
+PRINT FIRST
+1   Open Print/TrackCheck_P1S.3mf as a project in Bambu Studio, not as geometry.
+    Check the printer, nozzle, plate and filament against your setup. Choose the
+    correct preset for your brand of PLA, then slice and preview. If the spool
+    is regular rainbow PLA, choose the matching PLA preset rather than silk.
+    The single color shown in Studio is intentional. The spool supplies the color.
+
+2   Print this small check flat at 100% scale with the spool you plan to use.
+    Let the bed cool and remove the two rings as one piece. Hold the outside
+    and gently turn the inside. PASS = a full turn in either direction without
+    having to pry, and both rings remain together when lifted.
+    FAIL = fused or separated rings. Recheck first-layer squish, flow calibration
+    and any stray strings. Keep supports and brim off. Repeat the small check
+    before spending more filament. It tests the smallest joint, not all three.
+
+3   Open Print/BloomShift_P1S.3mf as a new project and confirm the same material.
+    Keep the model full size and flat, petals up. Do not separate or auto-arrange
+    the individual shells. Check the preview for three clear circular gaps.
+    If they are missing, check for a brim, supports or an XY expansion setting.
+
+4   After cooling, hold the center and turn the innermost row by hand. Work
+    outward, holding the adjacent row each time. Don't force a jammed ring.
+    Try aligning the ridges, then offset the middle row by half a petal (15°).
+    These are captive tracks, not ball bearings. A little movement is expected.
+
+SLICER ESTIMATES  /  Bambu Studio 2.9.2.65, not a physical print test
+TrackCheck     31.6 x 5.4 mm     34 layers     3.00 g      16 min 41 sec
+BloomShift     83 x 16.73 mm    104 layers    26.95 g   1 hr 41 min 37 sec
+Figures include estimated startup time. Allow extra filament for loading and
+purging. Matching your actual material can change these values.
+0.16 mm layers, 0.20 mm first layer, 2 walls, 12% gyroid, 5 top / 4 bottom
+layers, no supports, no brim, no raft. Projects contain no pre-sliced toolpaths.
+No additional hardware, glue, supports, AMS or color-change pauses.
+
+WHICH SPOOL?
+Dual- or tri-color coextruded silk PLA gives the best angle-dependent effect.
+For color changes by height, try a fast gradient. The model uses about 9 m;
+a roll with a much longer color run may not change color over this print.
+The included digital color study illustrates the geometry, not a guaranteed finish.
+
+MAKERWORLD  /  https://makerworld.com/en
+1. Verify all three joints with a real print. Keep a note of the exact spool,
+   profile and print result. If you changed settings, save your tested project
+   in Studio with Save Project As and share that version instead.
+2. Take these photos in soft light on a plain matte background:
+   Cover   /  Fill the frame, showing the entire flower at a slight angle.
+   Top     /  Capture the petals aligned, and again with one ring offset.
+   Action  /  Show a fingertip turning one row while the center stays still.
+   Base    /  Flip it over so the three separate tracks are visible.
+   Profile /  Use a real photo of the print made with that exact profile.
+   Optional: a continuous close-up video of the pattern change. A still camera
+   makes the movement of the rings much easier to see. No distracting graphics.
+3. Sign in on MakerWorld and start a new model upload. Use MakerWorld_Listing.txt
+   for the title, model description, category, tags and print-profile text.
+   For the flower's raw model use Model/BloomShift.stl. The print profile is
+   Print/BloomShift_P1S.3mf, not the STL or an exported .gcode.3mf.
+   The TrackCheck pair is an optional, separate clearance check; do not upload it
+   as the main flower profile. Include it only if you tested and photographed it.
+4. Add your own real model and profile photos. Use your actual print for the
+   cover. The Preview folder contains simulations, not photos or proof of fit.
+   Choose the license, attribution, AI disclosure and any program options yourself.
+   Verify the model preview and spelling, then publish when you are satisfied.
+   Nothing has been printed, uploaded to MakerWorld or published on your behalf.
+
+FILES
+Print/      Open one complete 3MF at a time in Studio. No machine-ready G-code.
+Model/      STLs in millimetres. Keep the nested shells together as one object.
+CAD/        STEP for CAD or Onshape. Four spline-based solids; no feature tree.
+            For printing, prefer the smaller 3MF. STEP import can be much heavier.
+Preview/    Three simulated multicolor views and a 3-second CAD motion study.
+Source/     Optional editable Python geometry for changing the clearances.
+            Requires Python 3 and NumPy. Run build.py in a fresh project folder.
+            Editing or scaling changes the fit. Regenerate, re-slice and retest.
+QA/         Geometry, validation and slice notes for the creator; not listing copy.
